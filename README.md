@@ -24,6 +24,12 @@ Demo game mobile browser yang dibuat dengan HTML, CSS, dan JavaScript murni. Tid
 - Interaksi: tombol INTERAKSI di layar, atau `E` / `Space`.
 - GAS: tahan tombol ⚡ untuk bergerak lebih cepat.
 
+## Tampilan mobile v1.1
+- HUD lebih ringkas dan responsif untuk layar HP.
+- Panel misi tidak lagi menutupi area permainan secara berlebihan.
+- Tombol kontrol diberi jarak aman dari bagian bawah browser.
+- Ukuran teks dan tombol menyesuaikan layar kecil.
+
 ## Isi demo
 - Kota Suka Jaya dengan jalan, bangunan, pepohonan, gudang, dan NPC.
 - Kendaraan kurir yang bisa dikendalikan.
